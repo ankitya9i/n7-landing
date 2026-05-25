@@ -14,7 +14,7 @@ export function FinalCTA() {
           }}
         />
         <Reveal>
-          <h2 className="relative text-[32px] sm:text-[44px] lg:text-[56px] font-medium leading-[1.1] tracking-tight">
+          <h2 className="relative h-section font-medium">
             Take the full advantage of going{" "}
             <span className="text-grad-primary">paper-less</span> now.
           </h2>

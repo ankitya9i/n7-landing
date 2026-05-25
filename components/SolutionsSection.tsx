@@ -1,24 +1,30 @@
 import { Button, LinkArrow } from "./ui/Button";
 import { Reveal } from "./ui/Reveal";
+import {
+  BankIcon,
+  MobileIcon,
+  ApiIcon,
+  LoanIcon,
+} from "./ui/Icon";
 
 const solutions = [
   {
-    icon: "🏦",
+    Icon: BankIcon,
     title: "Core Banking CB7",
     desc: "CB7 helps your financial institution improve client experience, automate and optimize procedures, simplify operations, improve risk management, and ensure full regulatory compliance.",
   },
   {
-    icon: "📱",
+    Icon: MobileIcon,
     title: "Digital Banking N7",
     desc: "N7 brings full capabilities across strategy, human-centred design, operations, engineering and data science to create and deliver disruptive innovation.",
   },
   {
-    icon: "🔗",
+    Icon: ApiIcon,
     title: "Open Banking",
     desc: "Our API banking helps you gain actionable insights, enable account aggregation, streamline customer onboarding, KYC, payment initiation, and offer predictive budgeting tools.",
   },
   {
-    icon: "💳",
+    Icon: LoanIcon,
     title: "Loan Origination System",
     desc: "End-to-end origination for NBFCs and banks — from intake and KYC to underwriting, decisioning and disbursal — on a single configurable platform.",
   },
@@ -44,8 +50,8 @@ export function SolutionsSection() {
           <div className="font-mono uppercase text-xs tracking-[0.25em] text-[var(--color-accent)] mb-4">
             Solutions
           </div>
-          <h2 className="text-[32px] sm:text-[42px] lg:text-[53px] font-medium leading-[1.1] tracking-tight max-w-3xl">
-            Built for every layer of the modern bank
+          <h2 className="h-section max-w-3xl">
+            Built for every layer of the modern bank.
           </h2>
         </Reveal>
 
@@ -62,8 +68,8 @@ export function SolutionsSection() {
                   }}
                 />
                 <div className="relative">
-                  <div className="w-12 h-12 rounded-2xl bg-grad-primary/20 border border-[var(--color-accent)]/30 flex items-center justify-center text-2xl">
-                    {s.icon}
+                  <div className="w-14 h-14 rounded-2xl border border-[var(--color-accent)]/30 bg-[var(--color-accent)]/10 flex items-center justify-center text-[var(--color-accent)]">
+                    <s.Icon width={26} height={26} />
                   </div>
                   <h3 className="mt-6 text-2xl md:text-[28px] font-medium tracking-tight">
                     {s.title}

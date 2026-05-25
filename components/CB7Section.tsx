@@ -44,7 +44,7 @@ export function CB7Section() {
           <div className="font-mono uppercase text-xs tracking-[0.25em] text-[var(--color-accent)] mb-4">
             Core Banking · CB7
           </div>
-          <h2 className="text-[34px] sm:text-[44px] lg:text-[53px] font-medium leading-[1.1] tracking-tight">
+          <h2 className="h-section font-medium">
             A complete cloud-based core banking.
           </h2>
           <p className="mt-5 text-white/65 max-w-lg">

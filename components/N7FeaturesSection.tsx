@@ -46,7 +46,7 @@ export function N7FeaturesSection() {
           <div className="font-mono uppercase text-xs tracking-[0.25em] text-[var(--color-accent-2)] mb-4">
             Digital Banking · N7
           </div>
-          <h2 className="text-[32px] sm:text-[42px] lg:text-[53px] font-medium leading-[1.1] tracking-tight max-w-3xl">
+          <h2 className="h-section font-medium max-w-3xl">
             Digital banking,{" "}
             <span className="text-grad-primary">out-of-the-box</span>.
           </h2>
@@ -89,7 +89,7 @@ export function N7FeaturesSection() {
                   </div>
                 </Reveal>
                 <Reveal delay={0.15}>
-                  <h3 className="text-[28px] sm:text-[34px] lg:text-[37px] font-medium leading-[1.15] tracking-tight">
+                  <h3 className="h-sub font-medium">
                     {g.heading}
                   </h3>
                   <p className="mt-4 text-black/65 max-w-xl">{g.body}</p>

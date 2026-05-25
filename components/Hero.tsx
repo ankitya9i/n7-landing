@@ -41,7 +41,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 28 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-            className="font-medium tracking-tight text-[40px] sm:text-[54px] lg:text-[67px] leading-[1.05]"
+            className="h-display"
           >
             The new <span className="text-grad-primary">foundation</span> of
             modern banking

@@ -35,7 +35,7 @@ export function CaseStudiesSection() {
               <div className="font-mono uppercase text-xs tracking-[0.25em] text-[var(--color-accent)] mb-4">
                 Case Studies
               </div>
-              <h2 className="text-[32px] sm:text-[40px] lg:text-[48px] font-medium leading-[1.15] tracking-tight max-w-2xl">
+              <h2 className="h-section font-medium max-w-2xl">
                 Our case studies.
               </h2>
             </div>
